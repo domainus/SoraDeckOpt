@@ -1,0 +1,41 @@
+# SoraDeckOpt Configuration (Optional)
+# Copy this file to "SoraDeckOpt.ini" next to sora_1st.exe to override defaults.
+# All optimizations are enabled by default.
+
+# Set MasterEnable = 0 to disable all optimizations (pure vanilla comparison)
+MasterEnable = 1
+
+# --- GPU / Shader Optimizations ---
+DirectStaticShadow = 1
+DynShadowHalfRes = 1
+ShadowCascadeCache = 1
+Cascade1Period = 3
+Cascade2Period = 6
+ShadowUnbindDummyRTV = 1
+ShadowDitherPSOpt = 1
+ShadowTileCopyOpt = 1
+ShadowBlurOpt = 1
+
+VolFogScatterHiZ = 1
+VolFogInjectHiZ = 1
+VolFogXYDiv = 2
+VolFogZDiv = 4
+
+GBufferOpt = 1
+SsaoContactOpt = 1
+SsaoBlurOpt = 1
+SunShaftOpt = 1
+BloomGaussOpt = 1
+SmaaOpt = 1
+ParticleSortOpt = 1
+StateFilter = 1
+
+# --- Low-Level x64 CPU Optimizations ---
+CpuSimdOpt = 1
+CpuParallelCollect = 1
+CpuParallelChars = 1
+CpuParallelUpload = 1
+AsyncXInput = 1
+
+# --- Diagnostics ---
+EnableProfiler = 0
